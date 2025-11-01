@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Technical Experience",
+    "weight": 35,
+    "type": "score",
+    "description": "Relevant past project experience and performance"
+  },
+  {
+    "name": "Project Methodology",
+    "weight": 25,
+    "type": "score",
+    "description": "Clarity and quality of proposed technical approach"
+  },
+  {
+    "name": "Key Personnel",
+    "weight": 15,
+    "type": "score",
+    "description": "Team qualifications and project staff skills"
+  },
+  {
+    "name": "Financial Offer",
+    "weight": 25,
+    "type": "score",
+    "description": "Submitted BoQ, total price, cost competitiveness"
+  },
+  {
+    "name": "Bid Fee",
+    "type": "mandatory",
+    "description": "Payment of prescribed tender fee"
+  },
+  {
+    "name": "EMD",
+    "type": "mandatory",
+    "description": "Submission of Earnest Money Deposit as per NIT"
+  },
+  {
+    "name": "Affidavits & Forms",
+    "type": "mandatory",
+    "description": "Submission of all required affidavits and official forms"
+  }
+]
